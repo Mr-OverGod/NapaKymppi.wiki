@@ -10,7 +10,7 @@ Tämä on harjoitustyön etusivu
 # XXXX-palvelun vaatimusmäärittely
 
 
-![tsiskibit](https://memecrunch.com/meme/2AS1F/smile-nigga/image.jpg?w=554&c=1)
+![tsiskibit](https://s-media-cache-ak0.pinimg.com/564x/61/8a/29/618a297d97d7b67f7c64d919dc959c1c.jpg)
 
 
 ### Tiedot
