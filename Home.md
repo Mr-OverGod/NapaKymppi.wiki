@@ -15,6 +15,6 @@ Tämä on harjoitustyön etusivu
 
 ### Tiedot
 
-* Nimimerkki
-* Versionumero X.Y.Z
+* Kallosilmä
+* Versionumero 0.1
 * [Linkki vaatimusmäärittelyyn]()
