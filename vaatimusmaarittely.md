@@ -98,7 +98,7 @@ Palvelun pitää erottaa käyttäjät toisistaan.
 ### Suorituskyky? (Performance)
 
 Kuha ei kaadu
-![](https://www.google.fi/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwinqJy7ieLRAhWM1ywKHWKPCbAQjRwIBQ&url=http%3A%2F%2Fwww.memes.com%2Fimg%2F752722&psig=AFQjCNFAml1S6aWseZZWfDdC6TcxgJhMEw&ust=1485597868759491)
+![](http://images.memes.com/meme/752722)
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
