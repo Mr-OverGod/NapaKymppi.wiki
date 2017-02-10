@@ -10,3 +10,5 @@ Yksinkertaisuudessaan kuvaus sidosryhmistä
 ## Asiakasprofiileja
 
 ![Asiakasprofiileja](https://github.com/Mr-OverGod/NapaKymppi/blob/master/Asiakasprofiileja.png?raw=true)
+
+![Renny](https://github.com/Mr-OverGod/NapaKymppi/blob/master/renny.jpg?raw=true)
