@@ -68,11 +68,7 @@ Tuotteella pitää olla helppokäyttöliittymä ja tuotteen pitää tunnistaa er
 | GENREQ003 | Tietoturva | Tietoturva | Ohjelmoija | 
 | GENREQ004 | Opettaja voi seurata arvostelun etenemistä | Käyttöliittymä | Ohjelmoija | 
 | GENREQ005 | Palvelu antaa asiakkaan kutsulinkin vasta kun työ on palautettu | Tietoturva | Ohjelmoija | 
-| GENREQ006 | Päivitettävyys | Käytettävyys | Ohjelmoija/Ylläpitäjä | 
-| GENREQ007 | Käyttöalusta tuki | Käytettävyys | Ohjelmoija | 
-| GENREQ008 | Opisjekelija pystyy seuraamaan omaa arvostelua | Käyttöliittymä | Ohjelmoija | 
-| GENREQ009 | Opettaja ei voi käyttää ilman tunnuksia | Kirjautuminen | Ohjelmoija | 
-| GENREQ010 | Erikäyttäjät eivät pääse tutkimaan muiden etenemistä | Tietoturva | Ohjelmoija | 
+
 
 
 
@@ -89,11 +85,16 @@ Toiminta pitää olla helppoa ja sujuvaa
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| GENREQ001 | Voi kirjautua oppilas/opettaja tunnuksilla | Kirjautuminen | Ohjelmoija | 
+| GENREQ002 | Oppilas/asiakas voi tarkastaa ilman tunnuksia | Kirjautuminen | Ohjelmoija | 
+| GENREQ003 | Tietoturva | Tietoturva | Ohjelmoija | 
+| GENREQ004 | Opettaja voi seurata arvostelun etenemistä | Käyttöliittymä | Ohjelmoija | 
+| GENREQ005 | Palvelu antaa asiakkaan kutsulinkin vasta kun työ on palautettu | Käyttöliittymä | Ohjelmoija | 
+| GENREQ006 | Päivitettävyys | Käytettävyys | Ohjelmoija/Ylläpitäjä | 
+| GENREQ007 | Käyttöalusta tuki | Käytettävyys | Ohjelmoija | 
+| GENREQ008 | Opisjekelija pystyy seuraamaan omaa arvostelua | Käyttöliittymä | Ohjelmoija | 
+| GENREQ009 | Opettaja ei voi käyttää ilman tunnuksia | Kirjautuminen | Ohjelmoija | 
+| GENREQ010 | Erikäyttäjät eivät pääse tutkimaan muiden etenemistä | Tietoturva | Ohjelmoija |  
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
@@ -107,9 +108,9 @@ Kuha ei kaadu
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Ei liian raskas käyttöliittymä | Suorituskyky | Ohjelmoija | 
-| REQ00x | Vasteaika tarpeeksi pieni | Suorituskyky | Ohjelmoija | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| REQ001 | Ei liian raskas käyttöliittymä | Suorituskyky | Ohjelmoija | 
+| REQ002 | Vasteaika tarpeeksi pieni | Suorituskyky | Ohjelmoija | 
+
 
 ### Luotettavuus?
 
