@@ -56,22 +56,6 @@ Totuus asiakaspolusta
 ![](https://github.com/Mr-OverGod/NapaKymppi/blob/master/Untitled%20Diagram.png?raw=true)
 
 
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
-
-Tuotteella pitää olla helppokäyttöliittymä ja tuotteen pitää tunnistaa erikäyttäjät. Mahdollisesti myös eristää pahikset.
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| GENREQ001 | Voi kirjautua oppilas/opettaja tunnuksilla | Kirjautuminen | Ohjelmoija | 
-| GENREQ002 | Oppilas/asiakas voi tarkastaa ilman tunnuksia | Kirjautuminen | Ohjelmoija | 
-| GENREQ003 | Tietoturva | Tietoturva | Ohjelmoija | 
-| GENREQ004 | Opettaja voi seurata arvostelun etenemistä | Käyttöliittymä | Ohjelmoija | 
-| GENREQ005 | Palvelu antaa asiakkaan kutsulinkin vasta kun työ on palautettu | Tietoturva | Ohjelmoija | 
-
-
-
-
 ## Yleiset käyttötapaukset (General Use Cases)
 
 Arvioida opinnäytetyö
@@ -81,7 +65,8 @@ Arvioida opinnäytetyö
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
-Toiminta pitää olla helppoa ja sujuvaa
+Tuotteella pitää olla helppokäyttöliittymä ja tuotteen pitää tunnistaa erikäyttäjät. Mahdollisesti myös eristää pahikset.
+
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
@@ -118,9 +103,9 @@ Ulkopuolisten ei pidä päästä muuntelemaan arvosanoja. Ja ainoastaan ohjaajat
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
+| REQ00x | Tietokanta varmuuskopioitu | Luotettavuus | Ylläpitäjä | 
+| REQ00x | Tunnistautuminen | Luotettavuus | Ohjelmoija | 
+| REQ00x | Ei mainoksia | Luotettavuus | Ohjelmoija | 
 
 
 ### Tietoturva?
@@ -129,12 +114,9 @@ Kaikki tieto pitää olla salassa ulkopuolisilta. Ainoastaan ohjaajat pääsevä
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+| REQ001 | https salattu | Tietoturva | Ohjelmoija | 
+| REQ002 | Koodi ei ole hyväksikäytettävissä ulkopuolisille | Tietoturva | Ohjelmoija | 
+
 
 ### Käytettävyys
 
@@ -142,11 +124,8 @@ Pitäisi olla mahdollisemman helppo ja yksinkertainen.
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQ001 | Päivitettävyys | Käytettävyys | Ohjelmoija | 
+| REQ002 | Dynaaminen rakenne | Käytettävyys | Ohjelmoija | 
 
 
 ## Palvelu MockUp-prototyyppi
