@@ -1,4 +1,6 @@
-[Asiakasprofiileja](https://github.com/Mr-OverGod/NapaKymppi/blob/master/Asiakasprofiileja.png?raw=true)
+
+
+![Asiakasprofiileja](https://github.com/Mr-OverGod/NapaKymppi/blob/master/Asiakasprofiileja.png?raw=true)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
