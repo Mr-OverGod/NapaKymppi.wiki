@@ -40,7 +40,7 @@ Opiskelijan tarvii tehdä opinnäytetyö, jotta hän valmistuu. Hän hommaa työ
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-[Asiakasprofiileja](https://github.com/Mr-OverGod/NapaKymppi/blob/master/Asiakasprofiileja.png?raw=true)
+[Asiakasprofiileja ja sidosryhmät](Profiilit ja sidosryhmät)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
