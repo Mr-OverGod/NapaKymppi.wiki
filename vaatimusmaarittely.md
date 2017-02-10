@@ -42,18 +42,10 @@ Opiskelijan tarvii tehdä opinnäytetyö, jotta hän valmistuu. Hän hommaa työ
 
 [Asiakasprofiileja ja sidosryhmät](Profiilit ja sidosryhmät)
 
-## Sidosryhmäkuva (Stakeholder map)
-
-Yksinkertaisuudessaan kuvaus sidosryhmistä
-
-
-![](https://github.com/Mr-OverGod/NapaKymppi/blob/master/Stakeholder.png?raw=true)
 
 ## Asiakaspolku (Customer Journey)
 
-Totuus asiakaspolusta
-
-![](https://github.com/Mr-OverGod/NapaKymppi/blob/master/Untitled%20Diagram.png?raw=true)
+[Totuus asiakaspolusta](Asiakaspolku)
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
