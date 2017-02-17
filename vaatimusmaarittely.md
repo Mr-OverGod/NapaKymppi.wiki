@@ -80,6 +80,7 @@ Palvelun pitää erottaa käyttäjät toisistaan.
 ### Suorituskyky? (Performance)
 
 Kuha ei kaadu
+
 ![](https://github.com/Mr-OverGod/NapaKymppi/blob/master/752722.png?raw=true)
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
