@@ -123,9 +123,9 @@ Pitäisi olla mahdollisemman helppo ja yksinkertainen.
 ## Palvelu MockUp-prototyyppi
 
 
--
+Linkkejä eri näkymiin prototyyppi sivuista
 
-![]()
+[Mockup prototyypit](mockup)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
