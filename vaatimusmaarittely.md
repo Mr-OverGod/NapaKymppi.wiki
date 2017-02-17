@@ -125,7 +125,7 @@ Pitäisi olla mahdollisemman helppo ja yksinkertainen.
 
 Linkkejä eri näkymiin prototyyppi sivuista
 
-[Mockup prototyypit](mockup)
+[Mockup prototyypit](https://www.fluidui.com/editor/live/preview/p_4Qvl9UKSfpaBpTVSQ5r5n1LECF5Mw4Fe.1487322598723)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
