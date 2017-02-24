@@ -47,6 +47,11 @@ Opiskelijan tarvii tehdä opinnäytetyö, jotta hän valmistuu. Hän hommaa työ
 [Totuus asiakaspolusta](Asiakaspolku)
 
 
+## Touchpoint
+
+![Touchpoint](https://github.com/Mr-OverGod/NapaKymppi/blob/master/touchpoint.jpg?raw=true)
+
+
 ## Yleiset käyttötapaukset (General Use Cases)
 
 Arvioida opinnäytetyö
