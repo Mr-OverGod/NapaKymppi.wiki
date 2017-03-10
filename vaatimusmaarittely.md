@@ -44,7 +44,7 @@ Opiskelijan tarvii tehdä opinnäytetyö, jotta hän valmistuu. Hän hommaa työ
 
 ## Asiakaspolku (Customer Journey)
 
-[Totuus asiakaspolusta](https://github.com/Mr-OverGod/NapaKymppi/blob/master/customer.jpg?raw=true)
+![Totuus asiakaspolusta](https://github.com/Mr-OverGod/NapaKymppi/blob/master/customer.jpg?raw=true)
 
 
 ## Touchpoint
