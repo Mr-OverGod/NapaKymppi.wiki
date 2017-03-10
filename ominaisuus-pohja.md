@@ -18,7 +18,7 @@ Arvotimaan sisäänkirjautuminen
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-![Prototyyppi kuvat](https://www.fluidui.com/editor/live/preview/p_4Qvl9UKSfpaBpTVSQ5r5n1LECF5Mw4Fe.1487322598723)
+[Prototyyppi kuvat](https://www.fluidui.com/editor/live/preview/p_4Qvl9UKSfpaBpTVSQ5r5n1LECF5Mw4Fe.1487322598723)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
