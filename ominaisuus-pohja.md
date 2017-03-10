@@ -18,7 +18,7 @@ Arvotimaan sisäänkirjautuminen
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-[Prototyyppi kuvat](https://www.fluidui.com/editor/live/preview/p_4Qvl9UKSfpaBpTVSQ5r5n1LECF5Mw4Fe.1487322598723)
+![Prototyyppi kuva](https://github.com/Mr-OverGod/NapaKymppi/blob/master/kirjautuminen.jpg?raw=true)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
