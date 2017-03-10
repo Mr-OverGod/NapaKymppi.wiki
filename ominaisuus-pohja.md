@@ -2,6 +2,7 @@
 
 * Ominaisuuden vastuuhenkilö: Ohjelmoija
 * Status Hyväksytty
+
 ### Kuvaus
 
 Arvotimaan sisäänkirjautuminen
