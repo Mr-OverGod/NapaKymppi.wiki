@@ -1,45 +1,38 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus1 Kirjautuminen
 
-* Ominaisuuden vastuuhenkilö: Marko Polo
-* Status (Ehdotus/Hyväksytty/Hylätty)
-
+* Ominaisuuden vastuuhenkilö: Ohjelmoija
+* Status Hyväksytty
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
-
+Arvotimaan sisäänkirjautuminen
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
-
-* [Use Case 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
-* [Use Case 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
-
+* [Use Case](Use Case)
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
-#3
+* Käyttäjän tarvitsee kirjautua Arvotimaan, jotta hän voi sitä käyttää
+* Kirjautumisessa on myös aika katkos, jolla ehkäistään väärinkäyttöä
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+![Prototyyppi kuvat](https://www.fluidui.com/editor/live/preview/p_4Qvl9UKSfpaBpTVSQ5r5n1LECF5Mw4Fe.1487322598723)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Käyttäjä voi kirjautua ja luoda omat tunnuksensa etusivulta
+* Perus tietoturva pitää olla taattu käyttäjälle
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* Kirjautuminen ei saa kestää kauaa.
+* Kirjauduttuaan sisään lähtee timeout käyntiin joka kirjauttaa automaattisesti pihalle jos käyttäjä on tarpeeksi kauan idlenä
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Tunnusten luominen onnistuu kerran/sposti
 
 
 ### Ominaisuuuteen liittyävät testitapaukset
