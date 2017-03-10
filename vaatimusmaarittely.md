@@ -57,8 +57,11 @@ Opiskelijan tarvii tehdä opinnäytetyö, jotta hän valmistuu. Hän hommaa työ
 
 
 [Opiskelijan Use Case](https://github.com/Mr-OverGod/NapaKymppi/blob/master/usecasejarno2.jpg?raw=true)
+
 [Työnantajan Use Case](https://github.com/Mr-OverGod/NapaKymppi/blob/master/usecasejarno3.jpg?raw=true)
+
 [Koulutusvastaavien Use Case](https://github.com/Mr-OverGod/NapaKymppi/blob/master/usecasejarno.jpg?raw=true)
+
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
