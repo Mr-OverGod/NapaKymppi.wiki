@@ -55,7 +55,7 @@ Opiskelijan tarvii tehdä opinnäytetyö, jotta hän valmistuu. Hän hommaa työ
 ## Yleiset käyttötapaukset (General Use Cases)
 
 
-[Use Case skenaariot](#Use case)
+[Use Case skenaariot](https://github.com/Mr-OverGod/NapaKymppi/wiki/Use-case)
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
