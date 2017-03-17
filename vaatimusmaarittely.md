@@ -150,9 +150,9 @@ Tietoturvallista arviointia opinnäytetyölle sähköisessä muodossa
 
 | Aika + Ominaisuuus | Kuvaus | Vastuu |
 |:-:|:-:|:-:|
-| 1.1.2017 [Ominaisuus 1](https://github.com/Mr-OverGod/NapaKymppi/wiki/ominaisuus-1) | Ohjelmoija |
-| 1.4.2018 [Ominaisuus 2](https://github.com/Mr-OverGod/NapaKymppi/wiki/ominaisuus-2) | Ohjelmoija |
-| 15.4.2019 [Ominaisuus 3](https://github.com/Mr-OverGod/NapaKymppi/wiki/ominaisuus-3) | Ohjelmoija |
+| 1.1.2017 [Ominaisuus 1](https://github.com/Mr-OverGod/NapaKymppi/wiki/ominaisuus-1) | Kirjautuminen | Ohjelmoija |
+| 1.4.2018 [Ominaisuus 2](https://github.com/Mr-OverGod/NapaKymppi/wiki/ominaisuus-2) | Työnliittäminen | Ohjelmoija |
+| 15.4.2019 [Ominaisuus 3](https://github.com/Mr-OverGod/NapaKymppi/wiki/ominaisuus-3) | Sivulla navigointi | Ohjelmoija |
 
 
 ### Ylläpito (Maintenance)
