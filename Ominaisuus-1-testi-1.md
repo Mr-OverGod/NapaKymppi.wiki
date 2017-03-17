@@ -1,49 +1,45 @@
 ### Testitapaus ID  : TCID1234
 
-  * Testitapauksen suunnittelija: xxxx
+  * Testitapauksen suunnittelija: Samu
   * Testitapauksen hyväksyjä: xx
-  * Luontipvm : 26.0x.20xx
+  * Luontipvm : 17.03.2017
 
-### Päivityshistoria
-
-* versio 0.1 - 26.0x.20xx - Narsuman - testitapaus luotu
 
 ### Testitapauksen kuvaus
 
-Mitä pyritään tarkistamaan/testaamaan?
+Testataan sisäänkirjautumista ja tunnuksien luomista. Oikeilla tiedoilla ja väärillä tiedoilla. Testataan samalla onko mahdollisuutta käyttää ominaisuutta hyväksi.
 
 ### Lähde testille
 
-Minkä pohjalta testi on suunniteltu?
+Minkä tahansa jo aiemmin tehdyn testin pohjalta. From the internet.
 
 * vaatimus,ominaisuus,
 
 ### Alkutilanne (Pre-state): 
 
-* Mitä pitää olla valmiina ennen testin suorittamista?
+Sivut pitää olla valmiina.
 
 ### Testiaskeleet (Test Steps)
 
 
 Askel ja odotettu tulos
 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
+ 1. Tee oikeat tunnukset | odotettu tulos -> tekee tunnukset
+ 2. Kirjaudu tunnuksilla | odotettu tulos -> Kirjautuu sisään
+ 3. Tee tunnukset väärällä spostilla | odotettu tulos -> tunnukset luodaan mutta ei voida varmistaa koska varmistus linkkiä ei voida painaa
+ 4. Yritä kirjautua sisään väärillä tunnuksilla | odotettu tulos -> Ei päästä kirjautumaan
+ 5. Syötä random dataa eri kysely laatikkoihin | odotettu tulos -> hyväksyy vain "oikein" kirjoitettua dataa
+
  
 ### Huomioitava testin aikana
 
-* Huomio 1
+* Saa käyttää mielikuvitusta testien luomisessa ja testaamisessa
 
 ### Testin lopputilanne (End-State)
 
+Vain oikeilla tunnuksilla on päästy kirjautumaan sisään
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS: 
-* FAIL: 
+* PASS: Vain oikeat tunnukset ovat toimineet
+* FAIL: Sivu on hyväksynyt väärää dataa
