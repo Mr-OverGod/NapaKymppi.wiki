@@ -1,4 +1,4 @@
-### Testitapaus ID  : TCID1234
+### Testitapaus ID  : TCID001
 
   * Testitapauksen suunnittelija: Kallo_Silmä
   * Testitapauksen hyväksyjä: xx
