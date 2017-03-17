@@ -39,7 +39,7 @@ Opiskelijan tarvii tehdä opinnäytetyö, jotta hän valmistuu. Hän hommaa työ
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-[Asiakasprofiileja ja sidosryhmät](Profiilit ja sidosryhmät)
+[Asiakasprofiileja ja sidosryhmät](https://github.com/Mr-OverGod/NapaKymppi/wiki/Profiilit-ja-sidosryhm%C3%A4t)
 
 
 ## Asiakaspolku (Customer Journey)
@@ -138,7 +138,7 @@ Tietoturvallista arviointia opinnäytetyölle sähköisessä muodossa
 
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
-| [Ominaisuus 1](ominaisuus pohja) | Kirjautuminen | |
+| [Ominaisuus 1](https://github.com/Mr-OverGod/NapaKymppi/wiki/ominaisuus-pohja) | Kirjautuminen | |
 | [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 | [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 | [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
