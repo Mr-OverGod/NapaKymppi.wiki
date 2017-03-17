@@ -74,7 +74,8 @@ Tuotteella pitää olla helppokäyttöliittymä ja tuotteen pitää tunnistaa er
 | GENREQ007 | Käyttöalusta tuki | Käytettävyys | Ohjelmoija | 
 | GENREQ008 | Opisjekelija pystyy seuraamaan omaa arvostelua | Käyttöliittymä | Ohjelmoija | 
 | GENREQ009 | Opettaja ei voi käyttää ilman tunnuksia | Kirjautuminen | Ohjelmoija | 
-| GENREQ010 | Erikäyttäjät eivät pääse tutkimaan muiden etenemistä | Tietoturva | Ohjelmoija |  
+| GENREQ010 | Erikäyttäjät eivät pääse tutkimaan muiden etenemistä | Tietoturva | Ohjelmoija | 
+| GENREQ011 | Tiedostojen liittäminen on helppoa ja sujuvaa | Käyttöliittymä | Ohjelmoija |
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
