@@ -99,9 +99,9 @@ Ulkopuolisten ei pidä päästä muuntelemaan arvosanoja. Ja ainoastaan ohjaajat
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Tietokanta varmuuskopioitu | Luotettavuus | Ylläpitäjä | 
-| REQ00x | Tunnistautuminen | Luotettavuus | Ohjelmoija | 
-| REQ00x | Ei mainoksia | Luotettavuus | Ohjelmoija | 
+| REQ003 | Tietokanta varmuuskopioitu | Luotettavuus | Ylläpitäjä | 
+| REQ004 | Tunnistautuminen | Luotettavuus | Ohjelmoija | 
+| REQ005 | Ei mainoksia | Luotettavuus | Ohjelmoija | 
 
 
 ### Tietoturva?
@@ -110,8 +110,8 @@ Kaikki tieto pitää olla salassa ulkopuolisilta. Ainoastaan ohjaajat pääsevä
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | https salattu | Tietoturva | Ohjelmoija | 
-| REQ002 | Koodi ei ole hyväksikäytettävissä ulkopuolisille | Tietoturva | Ohjelmoija | 
+| REQ006 | https salattu | Tietoturva | Ohjelmoija | 
+| REQ007 | Koodi ei ole hyväksikäytettävissä ulkopuolisille | Tietoturva | Ohjelmoija | 
 
 
 ### Käytettävyys
@@ -120,8 +120,8 @@ Pitäisi olla mahdollisemman helppo ja yksinkertainen.
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Päivitettävyys | Käytettävyys | Ohjelmoija | 
-| REQ002 | Dynaaminen rakenne | Käytettävyys | Ohjelmoija | 
+| REQ008 | Päivitettävyys | Käytettävyys | Ohjelmoija | 
+| REQ009 | Dynaaminen rakenne | Käytettävyys | Ohjelmoija | 
 
 
 ## Palvelu MockUp-prototyyppi
@@ -171,11 +171,11 @@ Tietoturvallista arviointia opinnäytetyölle sähköisessä muodossa
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Yllläpito | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tekninen | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQ010 | Vaatimus? | Yllläpito | Kuka vastaa | 
+| REQ011 | Vaatimus? | Tekninen | Kuka vastaa | 
+| REQ012 | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQ013 | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQ014 | Vaatimus? | Käytettävyys | Kuka vastaa | 
 
 ### Yleinen tietokantakuvaus (Database ER-diagram)
 
@@ -190,11 +190,11 @@ ER-kaavio
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
+| REQ015 | Vaatimus? | Testattavuus | Kuka vastaa | 
+| REQ016 | Vaatimus? | Testattavuus | Kuka vastaa | 
+| REQ017 | Vaatimus? | Testattavuus | Kuka vastaa | 
+| REQ018 | Vaatimus? | Testattavuus | Kuka vastaa | 
+| REQ019 | Vaatimus? | Testattavuus | Kuka vastaa | 
 
 
 
