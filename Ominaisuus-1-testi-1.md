@@ -1,6 +1,6 @@
 ### Testitapaus ID  : TCID1234
 
-  * Testitapauksen suunnittelija: Samu
+  * Testitapauksen suunnittelija: Kallo_Silmä
   * Testitapauksen hyväksyjä: xx
   * Luontipvm : 17.03.2017
 
