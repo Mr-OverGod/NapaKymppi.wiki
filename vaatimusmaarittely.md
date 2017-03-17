@@ -148,12 +148,11 @@ Tietoturvallista arviointia opinnäytetyölle sähköisessä muodossa
 
 ## Julkaisun suunnitelma
 
-| Aika + Ominaisuuus | Kuvaus | Vastuu | Prioriteetti |
-|:-:|:-:|:-:|:-:|
-| 1.1.201x [Ominaisuus 1](https://github.com/Mr-OverGod/NapaKymppi/wiki/ominaisuus-1) | | |
-| 1.4.201x [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 15.4.201x [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 5.5.201x [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
+| Aika + Ominaisuuus | Kuvaus | Vastuu |
+|:-:|:-:|:-:|
+| 1.1.2017 [Ominaisuus 1](https://github.com/Mr-OverGod/NapaKymppi/wiki/ominaisuus-1) | Ohjelmoija |
+| 1.4.2018 [Ominaisuus 2](https://github.com/Mr-OverGod/NapaKymppi/wiki/ominaisuus-2) | Ohjelmoija |
+| 15.4.2019 [Ominaisuus 3](https://github.com/Mr-OverGod/NapaKymppi/wiki/ominaisuus-3) | Ohjelmoija |
 
 
 ### Ylläpito (Maintenance)
