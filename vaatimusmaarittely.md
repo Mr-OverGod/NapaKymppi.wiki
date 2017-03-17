@@ -141,7 +141,7 @@ Tietoturvallista arviointia opinnäytetyölle sähköisessä muodossa
 | :-: | :-: | :-: |
 | [Ominaisuus 1](https://github.com/Mr-OverGod/NapaKymppi/wiki/ominaisuus-1) | Kirjautuminen | |
 | [Ominaisuus 2](https://github.com/Mr-OverGod/NapaKymppi/wiki/ominaisuus-2) | Työn liittäminen | |
-| [Ominaisuus 3]((https://github.com/Mr-OverGod/NapaKymppi/wiki/ominaisuus-3) | Sivulla navigointi | |
+| [Ominaisuus 3](https://github.com/Mr-OverGod/NapaKymppi/wiki/ominaisuus-3) | Sivulla navigointi | |
 
 
 
