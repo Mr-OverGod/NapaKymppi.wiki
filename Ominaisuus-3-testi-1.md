@@ -1,49 +1,41 @@
-### Testitapaus ID  : TCID1234
+### Testitapaus ID  : TCID005
 
-  * Testitapauksen suunnittelija: xxxx
+  * Testitapauksen suunnittelija: Chinese pioneer of hacking and arms dealing.
   * Testitapauksen hyväksyjä: xx
-  * Luontipvm : 26.0x.20xx
-
-### Päivityshistoria
-
-* versio 0.1 - 26.0x.20xx - Narsuman - testitapaus luotu
+  * Luontipvm : 17.3.2017
 
 ### Testitapauksen kuvaus
 
-Mitä pyritään tarkistamaan/testaamaan?
+Sivulla navigointia ja sen käytettävyyttä
 
 ### Lähde testille
 
-Minkä pohjalta testi on suunniteltu?
+http://www.websitepulse.com/help/testtools.china-test.html
 
-* vaatimus,ominaisuus,
 
 ### Alkutilanne (Pre-state): 
 
-* Mitä pitää olla valmiina ennen testin suorittamista?
+* Sivuston pitää olla tehtynä valmiiksi ennen testaamista
 
 ### Testiaskeleet (Test Steps)
 
 
 Askel ja odotettu tulos
 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
- 1. Step 
+ 1. Käytä sivustoa yksinkertaisesti liikkumalla palkista palkkiin | odotettu tulos -> sivusto toimii moitteettomasti
+ 1. Käytä sivustoa avaamalla useita välilehtiä ja navigoi usealla sivustolla yhtäaikaisesti. Päivittele tietoja eri järjestyksessä sivustolle | odotettu tulos -> sivusto päivittää aina uusimman päivitetyn tiedon mukaan sivustoa. muita sivuja pitää päivittää, jotta tiedot näkyvät
+ 1. Yritä kaataa sivustoa mahdollisimman monella kiinalais taktiikalla | odotettu tulos -> sivusto kaatuu ja time outtaa käyttäjän. Poistaa cache datan.
+
  
 ### Huomioitava testin aikana
 
-* Huomio 1
+* Sivuston ei ole tarkoitus kestää suurta määrää dataa/käyttäjiä
 
 ### Testin lopputilanne (End-State)
 
+Sivustolla navigoiminen on vaivatonta ja sivuston kaataminen vaatii äärimmäisen paljon työtä ja mahdollisesti kirjauttaa käyttäjän pihalle ennenkö kaataa serveriä.
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS: 
-* FAIL: 
+* PASS: Sivustolla navigointi toimii ilman ongelmia ja on helppoa sekä loogista.
+* FAIL: Sivusto ei kestä järkevää määrää datan hallintaa. Sivuston sivut kestää ladata turhan kauan.
