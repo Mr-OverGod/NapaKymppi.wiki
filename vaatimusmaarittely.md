@@ -156,15 +156,6 @@ Tietoturvallista arviointia opinnäytetyölle sähköisessä muodossa
 | 5.5.201x [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 
 
-# Palvelun/ohjelmiston arkkitehtuuri 
-
-### Yleinen sijoittelunäkymä (Deployment diagram )
-
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
-
-
-# Arkkitehtuuriin/teknologiaan liityvät vaatimukset
-
 ### Ylläpito (Maintenance)
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
@@ -174,12 +165,6 @@ Tietoturvallista arviointia opinnäytetyölle sähköisessä muodossa
 | REQ012 | Vaatimus? | Käytettävyys | Kuka vastaa | 
 | REQ013 | Vaatimus? | Käytettävyys | Kuka vastaa | 
 | REQ014 | Vaatimus? | Käytettävyys | Kuka vastaa | 
-
-### Yleinen tietokantakuvaus (Database ER-diagram)
-
-ER-kaavio
-
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
 
 
 # Testauksen vaatimukset (Testing requirements)
@@ -205,9 +190,6 @@ ER-kaavio
 
 ### Dokumentit, standardit ja lähteet
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
 
 
 *Lähteet*
