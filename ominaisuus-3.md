@@ -1,47 +1,46 @@
-# Ominaisuus 2 Työn liittäminen
+# Ominaisuus 3 Sivulla navigointi
 
 * Ominaisuuden vastuuhenkilö: Ohjelmoija
 * Status Hyväksytty
 
 ### Kuvaus
 
-Arvotimaan työn liittäminen
+Arvotimassa navigointi
 
-### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
+### Tärkeimmät ominaisuuteen liittyvät käyttötapaukset
 
-* [Use Case #1](https://github.com/Mr-OverGod/NapaKymppi/wiki/Use-case)
+* Sivulla liikustelu pitää olla helppoa ja vaivatonta.
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
-* Käyttäjän tarvitsee liittää työ Arvotimaan, jotta se voidaan arvioida.
-* Työ on mahdollista julkaista Arvotimaan niin monessa muodossa kuin mahdollista, jotta ehkäistään dokumentin korruptoitumista
+* Käyttäjän on helppo navigoida sivustolla ja seurata työnsä arvostelunsa etenemistä sekä muita äärimmäisen tärkeitä ominaisuuksia mitä sivustolla on tarjota.
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-![Prototyyppi kuva](https://github.com/Mr-OverGod/NapaKymppi/blob/master/liitto.JPG?raw=true)
+![Prototyyppi kuva](https://github.com/Mr-OverGod/NapaKymppi/blob/master/navigointi.JPG?raw=true)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä voi liittä työnsä vain kirjautumalla sisään ja menemällä kyseiselle sivulla.
-* Käyttäjä voi liittä työnsä mahdollisesti missä texti muodossa tahansa. Suositellaan kuitenkin .docx
-* Vain opiskelija voi liittää töitä sivulle. Työ tulee näkyviin sivulla heti ja sitä ei tarvitse ladata erillsenä tiedostolle. Tämä mahdollisuus kuitenkin myös on.
+* Käyttäjä voi liikkua sivustolla ilman suurempia ongelmia
+* Eri navigointi palkkeihin on helppo päästä mistä kohtaa sivustoa tahansa
+* Kaikki asiaan liittyvät ominaisuudet on helposti löydettävissä ja loogisesti piilotettuna palkkien alle.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Työ varmuuskopioidaan JAMKin servereille
-* Kun työ on liitetty aukeaa mahdollisuus poistaa jaettu tiedosto tai liittää useampi
+* Sivustojen lataamiset ei saa kestää kauaa
+* Jokaisen navigointi palkin alta on löydyttävä asiaan kuuluvaa dataa
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Sivustolle ei voi ladata suurempaa tiedostoa kuin XXXMb
+* Mitä tehdä jos käyttäjä aukaisee useamman välilehden kerralla. Miten päivitys tehdään sivustoille ja miten ehkäistään idle ulos kirjautuminen.
 
 
 ### Ominaisuuuteen liittyävät testitapaukset
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Testitapaus 1](https://github.com/Mr-OverGod/NapaKymppi/wiki/Ominaisuus-2-testi-1)  | GENREQ011  | Ohjelmoija |
+| [Testitapaus 1](https://github.com/Mr-OverGod/NapaKymppi/wiki/Ominaisuus-3-testi-1)  | REQ009  | Ohjelmoija |
 
 
 ###  Aikataulu
