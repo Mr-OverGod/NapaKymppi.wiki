@@ -1,5 +1,7 @@
 ![Opiskelijan Use case](https://github.com/Mr-OverGod/NapaKymppi/blob/master/usecasejarno2.jpg?raw=true)
 
+Use Case 1
+
 Perus Jarnon tarpeet:
 
 -Luoda käyttäjätunnus
@@ -8,6 +10,8 @@ Perus Jarnon tarpeet:
 
 ![Työnantajan Use Case](https://github.com/Mr-OverGod/NapaKymppi/blob/master/usecasejarno3.jpg?raw=true)
 
+Use Case 2
+
 Työnantajan tarpeet:
 
 -Kirjautua palveluun valmiiksi generoidulla koodilla
@@ -15,6 +19,8 @@ Työnantajan tarpeet:
 
 
 ![Koulutus vastaavien Use Case](https://github.com/Mr-OverGod/NapaKymppi/blob/master/usecasejarno3.jpg?raw=true)
+
+Use case 3
 
 Koulutusvastaavien tarpeet:
 
