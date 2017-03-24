@@ -9,7 +9,7 @@ Arvotimaan sisäänkirjautuminen
 
 ### Tärkeimmät ominaisuuten liittyvät käyttötapaukset (Use Cases)
 
-* [Use Case](https://github.com/Mr-OverGod/NapaKymppi/wiki/Use-case)
+* [Use Case](https://github.com/Mr-OverGod/NapaKymppi/wiki/Use-case-1)
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
