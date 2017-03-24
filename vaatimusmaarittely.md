@@ -137,11 +137,11 @@ Linkkejä eri näkymiin prototyyppi sivuista
 
 Tietoturvallista arviointia opinnäytetyölle sähköisessä muodossa
 
-| Ominaisuus | Prioriteetti | Muuta |
+| Ominaisuus | Kuvaus | Muuta |
 | :-: | :-: | :-: |
-| [Ominaisuus 1](https://github.com/Mr-OverGod/NapaKymppi/wiki/ominaisuus-1) | Kirjautuminen | |
-| [Ominaisuus 2](https://github.com/Mr-OverGod/NapaKymppi/wiki/ominaisuus-2) | Työn liittäminen | |
-| [Ominaisuus 3](https://github.com/Mr-OverGod/NapaKymppi/wiki/ominaisuus-3) | Sivulla navigointi | |
+| [Ominaisuus 1](https://github.com/Mr-OverGod/NapaKymppi/wiki/ominaisuus-1) | Kirjautuminen | - |
+| [Ominaisuus 2](https://github.com/Mr-OverGod/NapaKymppi/wiki/ominaisuus-2) | Työn liittäminen | - |
+| [Ominaisuus 3](https://github.com/Mr-OverGod/NapaKymppi/wiki/ominaisuus-3) | Sivulla navigointi | - |
 
 
 
@@ -153,38 +153,6 @@ Tietoturvallista arviointia opinnäytetyölle sähköisessä muodossa
 | 1.1.2017 [Ominaisuus 1](https://github.com/Mr-OverGod/NapaKymppi/wiki/ominaisuus-1) | Kirjautuminen | Ohjelmoija |
 | 1.4.2018 [Ominaisuus 2](https://github.com/Mr-OverGod/NapaKymppi/wiki/ominaisuus-2) | Työnliittäminen | Ohjelmoija |
 | 15.4.2019 [Ominaisuus 3](https://github.com/Mr-OverGod/NapaKymppi/wiki/ominaisuus-3) | Sivulla navigointi | Ohjelmoija |
-
-
-### Ylläpito (Maintenance)
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ010 | Vaatimus? | Yllläpito | Kuka vastaa | 
-| REQ011 | Vaatimus? | Tekninen | Kuka vastaa | 
-| REQ012 | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ013 | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ014 | Vaatimus? | Käytettävyys | Kuka vastaa | 
-
-
-# Testauksen vaatimukset (Testing requirements)
-
-### Testattavuus
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ015 | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ016 | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ017 | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ018 | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ019 | Vaatimus? | Testattavuus | Kuka vastaa | 
-
-
-
-# Tunnistetut riskit ja testikohteet
-
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
-
 
 
 ### Dokumentit, standardit ja lähteet
