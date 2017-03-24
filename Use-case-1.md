@@ -4,7 +4,7 @@ Käyttäjä tekee tunnukset koulun sähköpostilla
 
 ## Kuva
 
-![](https://github.com/Mr-OverGod/NapaKymppi/raw/master/kirjautuminen.jpg?raw=true)
+![](https://github.com/Mr-OverGod/NapaKymppi/blob/master/tunnustenluontiusecase.jpg?raw=true)
 
 
 ###Laatija	Juutinen
