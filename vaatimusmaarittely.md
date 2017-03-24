@@ -161,7 +161,6 @@ Tietoturvallista arviointia opinnäytetyölle sähköisessä muodossa
 
 | ID | Lähde | Kuvaus | Linkki | 
 |:-:|:-:|:-:|:-:| 
-| Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
-- | 
-| Id1 | Google  | https://github.com/Mr-OverGod/NapaKymppi/blob/master/great_wall_trump-630x350.jpg?raw=true | 
+| Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely |
+| Id1 | Google | Kiinalaiset muurin tekijät | https://github.com/Mr-OverGod/NapaKymppi/blob/master/great_wall_trump-630x350.jpg?raw=true | 
 | - | -  | - | 
